@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O4 · Registrar resultado da vistoria · Denúncia Animal (protótipo)</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="">
+<div class="protobar" role="navigation" aria-label="Navegação do protótipo">
+  <span class="pb-id">O4</span><span class="pb-title">Registrar resultado da vistoria</span><span class="pb-fase">Fase 2</span>
+  <span class="pb-sp"></span>
+  <a href="#" data-back>← <span class="pb-label">Voltar</span></a>
+  <a href="mapa.html">☰ <span class="pb-label">Mapa das telas</span></a>
+  <a class="pb-viewer" href="celular.html">📱 Ver no celular</a>
+  <a class="pb-next" href="c11.html" title="Jornada completa, passo 15/19">Próxima → <span class="pb-label">C11</span></a>
+</div>
+<div class="app">
+  <aside class="app-side" aria-label="Menu do painel">
+    <a class="logo" href="o2.html"><img src="assets/logo.svg" alt="" style="background:#fff;border-radius:8px;padding:2px">Gestão</a>
+    <div class="org">Prefeitura de Santo André<br>Bem-Estar e Proteção Animal<br><span class="tag tag-sim" style="margin-top:6px">simulação</span></div>
+    <a class="nav on" href="o2.html">Fila</a><a class="nav" href="o5.html">Indicadores</a><a class="nav" href="o6.html">Relatórios</a>
+    <a class="nav" href="#" data-sim="Exportação CSV (simulada)">Exportar</a>
+    <div class="user">👤 Cláudia · triagem</div>
+  </aside>
+  <main class="app-main"><div aria-hidden="true" style="opacity:.35;pointer-events:none"><div class="app-top"><a href="o2.html" class="small">← Fila</a><h1>Caso #0417</h1><span class="prio alta">Alta</span><span class="tag">dentro da competência</span><span class="sp"></span></div>
+<div class="det-grid">
+  <div class="stack">
+    <div class="card"><h3>Denúncia</h3>
+      <dl class="dados"><dt>Local</dt><dd>Rua dos Ipês, 85 – Parque das Nações, Santo André</dd><dt>Animais</dt><dd>5 cães, porte pequeno e médio</dd><dt>Situação</dt><dd>Muitos animais num quintal pequeno, sujeira acumulada e mau cheiro, sem abrigo do sol</dd><dt>Desde quando</dt><dd>Mais de um mês</dd><dt>Relato</dt><dd>“Vejo isso da minha janela há mais de um mês, todos os dias. Outro vizinho também viu.”</dd><dt>Denunciante</dt><dd>Anonimato preservado · contato via Denúncia Animal</dd></dl>
+    </div>
+    <div class="card"><h3>Evidências</h3><div class="thumbs"><div class="thumb"><b>📷</b>01/12 19:40</div><div class="thumb"><b>📷</b>01/12 19:41</div><div class="thumb"><b>🎥</b>0:24</div></div>
+      <div class="mapa-mini" style="margin-top:12px"><svg class="chart" viewBox="0 0 320 150" role="img" aria-label="Mapa ilustrativo do endereço"><rect width="320" height="150" fill="#E8EEED"/>
+<path d="M0 50h320M0 110h320M80 0v150M200 0v150" stroke="#fff" stroke-width="10"/><rect x="95" y="62" width="40" height="36" fill="#D7EDEA"/><rect x="140" y="62" width="50" height="36" fill="#CFDAD8"/>
+<circle cx="115" cy="80" r="9" fill="#C62828" stroke="#fff" stroke-width="3"/><text x="130" y="140">Rua dos Ipês, 85 · ilustrativo</text></svg></div></div>
+  </div>
+  <div class="stack">
+    <div class="card"><h3>Checklist · 6/6</h3><ul class="check-list small"><li>Endereço completo</li><li>Tipo de animal</li><li>Tipo de condição</li><li>Quantidade de animais</li><li>Descrição detalhada</li><li>Fotos ou vídeo</li></ul></div>
+    <div class="card"><h3>Linha do tempo</h3><ol class="timeline small">
+      <li class="ok"><div class="t-data">01/12 19:49</div>Relato recebido (WhatsApp)</li>
+      <li class="ok"><div class="t-data">02/12 08:15</div>Triagem: Cláudia</li>
+      <li class="agora"><div class="t-data">próximo passo</div>Agendar vistoria</li></ol></div>
+    <div class="card stack">
+      <button class="btn btn-primary btn-block" data-sim="Vistoria agendada para 12/12 · cidadão avisado pelo WhatsApp (ver C10)">📅 Agendar vistoria</button>
+      <a class="btn btn-cta btn-block" href="o4.html">Registrar resultado</a>
+      <button class="btn btn-ghost btn-block" data-sim="Sugestão: Vigilância em Saúde (condição sanitária) ou DEPA (se houver crime)">Encaminhar à Vigilância em Saúde / DEPA</button>
+    </div>
+  </div>
+</div></div>
+<div class="modal-bg"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="m-t">
+  <h2 id="m-t">Registrar resultado · #0417</h2>
+  <div class="field"><label for="d">Data da vistoria</label><input id="d" type="text" value="12/12/2026" readonly></div>
+  <fieldset class="field"><legend>Resultado</legend><div class="chips"><span class="chip on">Tutor orientado</span><span class="chip on">Prazo para limpeza e abrigo</span><span class="chip on">Nova vistoria agendada</span><span class="chip">Encaminhado à polícia</span><span class="chip">Animais recolhidos</span><span class="chip">Nada constatado</span></div></fieldset>
+  <div class="field"><label><input type="checkbox" checked disabled> Avisar o cidadão</label></div>
+  <div class="card-soft small"><b>Prévia da mensagem para o cidadão (WhatsApp):</b><br>“Novidade no caso #0417: o Departamento informou vistoria realizada hoje. O responsável foi orientado a limpar o espaço e dar abrigo aos animais, e recebeu prazo para se adequar. Uma nova vistoria está prevista. Eu te aviso do resultado.”</div>
+  <div class="btn-row" style="margin-top:18px"><a class="btn btn-primary" href="c11.html">Salvar e avisar</a><a class="btn btn-ghost" href="o3.html">Cancelar</a></div>
+</div></div></main>
+</div>
+<footer class="proto-foot"><span>Protótipo navegável · dados simulados</span></footer>
+<script src="assets/proto.js"></script>
+</body>
+</html>

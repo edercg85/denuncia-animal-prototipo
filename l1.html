@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L1 · Página pública · Denúncia Animal (protótipo)</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="">
+<div class="protobar" role="navigation" aria-label="Navegação do protótipo">
+  <span class="pb-id">L1</span><span class="pb-title">Página pública</span><span class="pb-fase">Fase 0–1</span>
+  <span class="pb-sp"></span>
+  <a href="#" data-back>← <span class="pb-label">Voltar</span></a>
+  <a href="mapa.html">☰ <span class="pb-label">Mapa das telas</span></a>
+  <a class="pb-viewer" href="celular.html">📱 Ver no celular</a>
+  <a class="pb-next" href="c1.html" title="Jornada completa, passo 2/19">Próxima → <span class="pb-label">C1</span></a>
+</div>
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="l1.html"><img src="assets/logo.svg" alt="">denúncia animal</a>
+  <nav class="site-nav" aria-label="Site">
+    <a class="nav-link" href="l1.html#como">Como funciona</a>
+    <a class="nav-link" href="b1.html">Dados da cidade</a>
+    <a class="nav-link" href="#" data-sim="Página para órgãos públicos: fora do escopo do protótipo">Para órgãos públicos</a>
+    <a class="btn btn-cta" href="c1.html">Denunciar</a>
+  </nav>
+</div></header><main>
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <span class="tag">Grátis · sem cadastro · sem app</span>
+    <h1 style="margin-top:12px">Viu maus-tratos a um animal? A gente te ajuda a denunciar no lugar certo.</h1>
+    <p class="lead">Você responde 4 perguntas, a gente diz qual órgão atende na sua cidade, organiza as provas e te conta o que aconteceu depois.</p>
+    <div class="btn-row" style="margin-top:20px">
+      <a class="btn btn-cta" href="c1.html">💬 Denunciar pelo WhatsApp</a>
+      <a class="btn btn-ghost" href="w1.html">🔒 Denunciar sem expor meu número</a>
+    </div>
+    <div class="card-emerg" style="margin-top:20px"><b>Animal em risco de morte agora?</b> Ligue <a href="#" data-sim="Simulado: abriria a discagem para o 190" style="color:var(--emerg);font-weight:700">190</a>. Não entre no local.</div>
+  </div>
+  <div class="card" aria-hidden="true" style="background:#EFEAE2;max-width:380px;justify-self:center;width:100%">
+    <div class="msg in" style="margin-bottom:8px">O animal corre risco de morte <b>agora</b>?</div>
+    <div class="msg out" style="margin-left:auto;margin-bottom:8px;width:max-content">Não</div>
+    <div class="wa-card" style="max-width:100%"><div class="wc-top">📍 Para onde vai a sua denúncia</div><div class="wc-body small">Em <b>Santo André</b>, quem atua é o <b>Departamento de Bem-Estar e Proteção Animal</b>.</div></div>
+  </div>
+</div></section>
+<section class="section" id="como"><div class="wrap">
+  <h2>Como funciona</h2>
+  <div class="grid-3 passos" style="margin-top:16px">
+    <div class="card passo"><h3>Identificar</h3><p class="muted">Onde, qual animal, o que está acontecendo. Em menos de 1 minuto você sabe qual órgão atende.</p></div>
+    <div class="card passo"><h3>Orientar</h3><p class="muted">Um checklist do que fotografar e descrever, com segurança, para a denúncia virar vistoria.</p></div>
+    <div class="card passo"><h3>Acompanhar</h3><p class="muted">A gente te avisa da triagem, da vistoria e do resultado. Nada de silêncio depois do envio.</p></div>
+  </div>
+</div></section>
+<section class="section"><div class="wrap grid-2">
+  <div class="card"><h3>Seus dados</h3><ul class="check-list small"><li>Usados só para levar a denúncia ao órgão e te dar retorno.</li><li>Seu nome e telefone não vão para quem você denunciou.</li><li>Pela web, dá para denunciar sem informar o número.</li></ul></div>
+  <div class="card"><h3>Dados da sua cidade</h3><p class="muted small">Quantas denúncias, quantas tiveram retorno e em quanto tempo. Números agregados, sem casos individuais.</p><a class="btn btn-ghost" href="b1.html">Ver dados de Santo André</a></div>
+</div></section>
+</main>
+<footer class="proto-foot"><span>Protótipo navegável · dados simulados</span></footer>
+<script src="assets/proto.js"></script>
+</body>
+</html>

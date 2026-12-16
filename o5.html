@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O5 · Indicadores de gestão · Denúncia Animal (protótipo)</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="">
+<div class="protobar" role="navigation" aria-label="Navegação do protótipo">
+  <span class="pb-id">O5</span><span class="pb-title">Indicadores de gestão</span><span class="pb-fase">Fase 2</span>
+  <span class="pb-sp"></span>
+  <a href="#" data-back>← <span class="pb-label">Voltar</span></a>
+  <a href="mapa.html">☰ <span class="pb-label">Mapa das telas</span></a>
+  <a class="pb-viewer" href="celular.html">📱 Ver no celular</a>
+  
+</div>
+<div class="app">
+  <aside class="app-side" aria-label="Menu do painel">
+    <a class="logo" href="o2.html"><img src="assets/logo.svg" alt="" style="background:#fff;border-radius:8px;padding:2px">Gestão</a>
+    <div class="org">Prefeitura de Santo André<br>Bem-Estar e Proteção Animal<br><span class="tag tag-sim" style="margin-top:6px">simulação</span></div>
+    <a class="nav" href="o2.html">Fila</a><a class="nav on" href="o5.html">Indicadores</a><a class="nav" href="o6.html">Relatórios</a>
+    <a class="nav" href="#" data-sim="Exportação CSV (simulada)">Exportar</a>
+    <div class="user">👤 Cláudia · triagem</div>
+  </aside>
+  <main class="app-main"><div class="app-top"><h1>Indicadores de gestão</h1><span class="sp"></span><span class="filtros" style="margin:0"><span>Últimos 6 meses ▾</span></span></div>
+<div class="grid-4">
+  <div class="kpi"><div class="k-label">Tempo médio até a vistoria</div><div class="k-valor">9 dias</div><div class="k-delta">↓ era 21 dias em julho</div></div>
+  <div class="kpi"><div class="k-label">Completas na chegada</div><div class="k-valor">82%</div><div class="k-delta">checklist 6/6</div></div>
+  <div class="kpi"><div class="k-label">Competência certa na 1ª tentativa</div><div class="k-valor">94%</div></div>
+  <div class="kpi"><div class="k-label">Cidadãos com retorno</div><div class="k-valor">88%</div></div>
+</div>
+<div class="grid-2" style="margin-top:16px">
+  <div class="card"><h3>Denúncias recebidas por mês</h3><svg class="chart" viewBox="0 0 320 170" role="img" aria-label="Gráfico de barras por mês, em denúncias"><line x1="10" y1="140" x2="310" y2="140" stroke="#DCE2E2"/><path class="mark" d="M21.0 140V71.4q0 -4 4 -4h20.0q4 0 4 4V140z" fill="#0E5E5A"><title>jul: 41 denúncias</title></path><text x="35.0" y="156" text-anchor="middle">jul</text><text class="val" x="35.0" y="61.4" text-anchor="middle">41</text><path class="mark" d="M71.0 140V59.0q0 -4 4 -4h20.0q4 0 4 4V140z" fill="#0E5E5A"><title>ago: 48 denúncias</title></path><text x="85.0" y="156" text-anchor="middle">ago</text><path class="mark" d="M121.0 140V51.9q0 -4 4 -4h20.0q4 0 4 4V140z" fill="#0E5E5A"><title>set: 52 denúncias</title></path><text x="135.0" y="156" text-anchor="middle">set</text><path class="mark" d="M171.0 140V35.9q0 -4 4 -4h20.0q4 0 4 4V140z" fill="#0E5E5A"><title>out: 61 denúncias</title></path><text x="185.0" y="156" text-anchor="middle">out</text><path class="mark" d="M221.0 140V20.0q0 -4 4 -4h20.0q4 0 4 4V140z" fill="#0E5E5A"><title>nov: 70 denúncias</title></path><text x="235.0" y="156" text-anchor="middle">nov</text><path class="mark" d="M271.0 140V103.3q0 -4 4 -4h20.0q4 0 4 4V140z" fill="#0E5E5A"><title>dez*: 23 denúncias</title></path><text x="285.0" y="156" text-anchor="middle">dez*</text><text class="val" x="285.0" y="93.3" text-anchor="middle">23</text></svg><p class="small muted">*dezembro até o dia 12.</p><details class="tabela"><summary>Ver como tabela</summary><table><tr><th>Mês</th><th>jul</th><th>ago</th><th>set</th><th>out</th><th>nov</th><th>dez*</th></tr><tr><th>Denúncias</th><td>41</td><td>48</td><td>52</td><td>61</td><td>70</td><td>23</td></tr></table></details></div>
+  <div class="card"><h3>Tempo médio até a vistoria (dias)</h3><svg class="chart" viewBox="0 0 320 170" role="img" aria-label="Gráfico de barras por mês, em dias"><line x1="10" y1="140" x2="310" y2="140" stroke="#DCE2E2"/><path class="mark" d="M21.0 140V20.0q0 -4 4 -4h20.0q4 0 4 4V140z" fill="#0E5E5A"><title>jul: 21 dias</title></path><text x="35.0" y="156" text-anchor="middle">jul</text><text class="val" x="35.0" y="10.0" text-anchor="middle">21</text><path class="mark" d="M71.0 140V37.7q0 -4 4 -4h20.0q4 0 4 4V140z" fill="#0E5E5A"><title>ago: 18 dias</title></path><text x="85.0" y="156" text-anchor="middle">ago</text><path class="mark" d="M121.0 140V55.4q0 -4 4 -4h20.0q4 0 4 4V140z" fill="#0E5E5A"><title>set: 15 dias</title></path><text x="135.0" y="156" text-anchor="middle">set</text><path class="mark" d="M171.0 140V73.1q0 -4 4 -4h20.0q4 0 4 4V140z" fill="#0E5E5A"><title>out: 12 dias</title></path><text x="185.0" y="156" text-anchor="middle">out</text><path class="mark" d="M221.0 140V85.0q0 -4 4 -4h20.0q4 0 4 4V140z" fill="#0E5E5A"><title>nov: 10 dias</title></path><text x="235.0" y="156" text-anchor="middle">nov</text><path class="mark" d="M271.0 140V90.9q0 -4 4 -4h20.0q4 0 4 4V140z" fill="#0E5E5A"><title>dez*: 9 dias</title></path><text x="285.0" y="156" text-anchor="middle">dez*</text><text class="val" x="285.0" y="80.9" text-anchor="middle">9</text></svg><details class="tabela"><summary>Ver como tabela</summary><table><tr><th>Mês</th><th>jul</th><th>ago</th><th>set</th><th>out</th><th>nov</th><th>dez*</th></tr><tr><th>Dias</th><td>21</td><td>18</td><td>15</td><td>12</td><td>10</td><td>9</td></tr></table></details></div>
+  <div class="card"><h3>Denúncias por bairro (90 dias)</h3><div class="heat"><div class="h5" title="Parque das Nações: 38 denúncias">Parque das Nações<b>38</b></div><div class="h5" title="Vila Luzita: 31 denúncias">Vila Luzita<b>31</b></div><div class="h4" title="Jardim Santo André: 24 denúncias">Jardim Santo André<b>24</b></div><div class="h4" title="Utinga: 19 denúncias">Utinga<b>19</b></div><div class="h3" title="Camilópolis: 14 denúncias">Camilópolis<b>14</b></div><div class="h3" title="Santa Teresinha: 12 denúncias">Santa Teresinha<b>12</b></div><div class="h2" title="Centro: 9 denúncias">Centro<b>9</b></div><div class="h2" title="Vila Assunção: 7 denúncias">Vila Assunção<b>7</b></div><div class="h1" title="Parque Capuava: 6 denúncias">Parque Capuava<b>6</b></div><div class="hs" title="Vila Scarpelli: menos de 5 casos, não exibido">Vila Scarpelli<b>&lt; 5</b></div></div><div class="legend-seq">menos <i style="background:var(--seq-1)"></i><i style="background:var(--seq-2)"></i><i style="background:var(--seq-3)"></i><i style="background:var(--seq-4)"></i><i style="background:var(--seq-5)"></i> mais · <i style="background:repeating-linear-gradient(45deg,#F4F6F6,#F4F6F6 3px,#DCE2E2 3px,#DCE2E2 6px)"></i> menos de 5 casos (não exibido)</div></div>
+  <div class="card"><h3>Situações mais relatadas</h3><ul class="rank"><li title="Sem água ou comida: 46"><span>Sem água ou comida</span><b>46</b><i><b style="width:100%"></b></i></li><li title="Muitos animais em espaço pequeno: 38"><span>Muitos animais em espaço pequeno</span><b>38</b><i><b style="width:83%"></b></i></li><li title="Sujeira ou sem abrigo: 33"><span>Sujeira ou sem abrigo</span><b>33</b><i><b style="width:72%"></b></i></li><li title="Acorrentado/preso: 27"><span>Acorrentado/preso</span><b>27</b><i><b style="width:59%"></b></i></li><li title="Abandonado: 18"><span>Abandonado</span><b>18</b><i><b style="width:39%"></b></i></li><li title="Agressão: 9"><span>Agressão</span><b>9</b><i><b style="width:20%"></b></i></li></ul></div>
+</div>
+<div class="btn-row" style="margin-top:16px"><a class="btn btn-primary" href="o6.html">Exportar relatório mensal (PDF)</a></div>
+<p class="small muted" style="margin-top:8px">São as métricas da E2 (seção 4). Todos os números são simulados.</p></main>
+</div>
+<footer class="proto-foot"><span>Protótipo navegável · dados simulados</span></footer>
+<script src="assets/proto.js"></script>
+</body>
+</html>

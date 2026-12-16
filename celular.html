@@ -1,0 +1,20 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ver no celular · Denúncia Animal (protótipo)</title><link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="assets/style.css"></head>
+<body><div class="viewer">
+  <div class="btn-row"><a class="btn btn-ghost" id="voltar" href="index.html">🖥 Ver no computador</a><a class="btn btn-ghost" href="mapa.html">☰ Mapa das telas</a></div>
+  <div class="vphone"><iframe id="tela" title="Tela do protótipo em tamanho de celular"></iframe></div>
+  <p class="small muted">Largura de 390 px (celular comum). Navegue normalmente dentro da moldura.</p>
+</div>
+<script>
+(function () {
+  var p = new URLSearchParams(location.search).get('p') || 'index.html';
+  if (!/^[a-z0-9]+\.html$/i.test(p)) p = 'index.html';
+  var f = document.getElementById('tela');
+  f.src = p;
+  document.getElementById('voltar').addEventListener('click', function (e) {
+    try { e.preventDefault(); location.href = f.contentWindow.location.pathname.split('/').pop() || p; }
+    catch (err) { location.href = p; }
+  });
+})();
+</script></body></html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O6 · Relatório mensal · Denúncia Animal (protótipo)</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="">
+<div class="protobar" role="navigation" aria-label="Navegação do protótipo">
+  <span class="pb-id">O6</span><span class="pb-title">Relatório mensal</span><span class="pb-fase">Fase 2</span>
+  <span class="pb-sp"></span>
+  <a href="#" data-back>← <span class="pb-label">Voltar</span></a>
+  <a href="mapa.html">☰ <span class="pb-label">Mapa das telas</span></a>
+  <a class="pb-viewer" href="celular.html">📱 Ver no celular</a>
+  
+</div>
+<div class="app">
+  <aside class="app-side" aria-label="Menu do painel">
+    <a class="logo" href="o2.html"><img src="assets/logo.svg" alt="" style="background:#fff;border-radius:8px;padding:2px">Gestão</a>
+    <div class="org">Prefeitura de Santo André<br>Bem-Estar e Proteção Animal<br><span class="tag tag-sim" style="margin-top:6px">simulação</span></div>
+    <a class="nav" href="o2.html">Fila</a><a class="nav" href="o5.html">Indicadores</a><a class="nav on" href="o6.html">Relatórios</a>
+    <a class="nav" href="#" data-sim="Exportação CSV (simulada)">Exportar</a>
+    <div class="user">👤 Cláudia · triagem</div>
+  </aside>
+  <main class="app-main"><div class="app-top"><h1>Relatório mensal · prévia</h1><span class="sp"></span><button class="btn btn-ghost" data-sim="Download do PDF (simulado)">⬇ Baixar PDF</button></div>
+<div class="card" style="max-width:800px;margin:0 auto;padding:36px">
+  <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--primaria);padding-bottom:12px;margin-bottom:16px">
+    <div><b>Prefeitura de Santo André</b><br><span class="small muted">Departamento de Bem-Estar e Proteção Animal · simulação</span></div>
+    <div style="text-align:right"><b>Novembro de 2026</b><br><span class="small muted">gerado por Denúncia Animal</span></div>
+  </div>
+  <div class="grid-4"><div class="kpi"><div class="k-label">Denúncias</div><div class="k-valor">70</div></div><div class="kpi"><div class="k-label">Vistorias</div><div class="k-valor">52</div></div><div class="kpi"><div class="k-label">Tempo médio</div><div class="k-valor">10 d</div></div><div class="kpi"><div class="k-label">Com retorno</div><div class="k-valor">88%</div></div></div>
+  <h3 style="margin-top:20px">Destaques</h3>
+  <ul class="small"><li>Tempo médio até a vistoria caiu de 12 para 10 dias.</li><li>Parque das Nações e Vila Luzita concentram 31% das denúncias.</li><li>9 denúncias duplicadas unificadas (menos 9 deslocamentos).</li><li>3 casos encaminhados à DEPA por indício de crime.</li></ul>
+  <h3>Denúncias por bairro</h3><div class="heat"><div class="h5" title="Parque das Nações: 38 denúncias">Parque das Nações<b>38</b></div><div class="h5" title="Vila Luzita: 31 denúncias">Vila Luzita<b>31</b></div><div class="h4" title="Jardim Santo André: 24 denúncias">Jardim Santo André<b>24</b></div><div class="h4" title="Utinga: 19 denúncias">Utinga<b>19</b></div><div class="h3" title="Camilópolis: 14 denúncias">Camilópolis<b>14</b></div><div class="h3" title="Santa Teresinha: 12 denúncias">Santa Teresinha<b>12</b></div><div class="h2" title="Centro: 9 denúncias">Centro<b>9</b></div><div class="h2" title="Vila Assunção: 7 denúncias">Vila Assunção<b>7</b></div><div class="h1" title="Parque Capuava: 6 denúncias">Parque Capuava<b>6</b></div><div class="hs" title="Vila Scarpelli: menos de 5 casos, não exibido">Vila Scarpelli<b>&lt; 5</b></div></div><div class="legend-seq">menos <i style="background:var(--seq-1)"></i><i style="background:var(--seq-2)"></i><i style="background:var(--seq-3)"></i><i style="background:var(--seq-4)"></i><i style="background:var(--seq-5)"></i> mais · <i style="background:repeating-linear-gradient(45deg,#F4F6F6,#F4F6F6 3px,#DCE2E2 3px,#DCE2E2 6px)"></i> menos de 5 casos (não exibido)</div>
+</div>
+<div class="btn-row" style="margin-top:16px"><a class="btn btn-ghost" href="o2.html">Voltar ao painel</a></div></main>
+</div>
+<footer class="proto-foot"><span>Protótipo navegável · dados simulados</span></footer>
+<script src="assets/proto.js"></script>
+</body>
+</html>

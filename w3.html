@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>W3 · Acompanhar sem identificação · Denúncia Animal (protótipo)</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="">
+<div class="protobar" role="navigation" aria-label="Navegação do protótipo">
+  <span class="pb-id">W3</span><span class="pb-title">Acompanhar sem identificação</span><span class="pb-fase">Fase 2</span>
+  <span class="pb-sp"></span>
+  <a href="#" data-back>← <span class="pb-label">Voltar</span></a>
+  <a href="mapa.html">☰ <span class="pb-label">Mapa das telas</span></a>
+  <a class="pb-viewer" href="celular.html">📱 Ver no celular</a>
+  
+</div>
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="l1.html"><img src="assets/logo.svg" alt="">denúncia animal</a>
+  <nav class="site-nav" aria-label="Site">
+    <a class="nav-link" href="l1.html#como">Como funciona</a>
+    <a class="nav-link" href="b1.html">Dados da cidade</a>
+    <a class="nav-link" href="#" data-sim="Página para órgãos públicos: fora do escopo do protótipo">Para órgãos públicos</a>
+    
+  </nav>
+</div></header><main class="wrap" style="padding:28px 20px;max-width:760px">
+  <div class="card" style="text-align:center">
+    <p class="muted" style="margin:0">Seu código de acompanhamento</p>
+    <p style="font-size:2.2rem;font-weight:700;letter-spacing:.04em;margin:4px 0;color:var(--primaria)">#0417-K7Q</p>
+    <p class="small muted">Guarde este código. Ele é a única forma de acompanhar o caso, porque não temos seus dados.</p>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <div class="field"><label for="cod">Consultar meu caso</label><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="cod" type="text" value="#0417-K7Q" readonly style="flex:1;min-width:180px"><button class="btn btn-primary" data-sim="Mostrando o estado em 12/12 (simulado)">Consultar</button></div></div>
+    <h3>Situação em 12/12/2026</h3>
+    <ol class="timeline">
+      <li class="ok"><div class="t-data">01/12</div>Denúncia enviada ao Departamento de Bem-Estar e Proteção Animal</li>
+      <li class="ok"><div class="t-data">02/12</div>Triagem: dentro da competência, prioridade alta</li>
+      <li class="ok"><div class="t-data">08/12</div>Vistoria agendada</li>
+      <li class="ok"><div class="t-data">12/12</div><b>Vistoria realizada.</b> Responsável orientado a limpar o espaço e dar abrigo aos animais, com prazo para se adequar. Nova vistoria prevista.</li>
+    </ol>
+  </div>
+  <div class="btn-row" style="margin-top:16px"><a class="btn btn-ghost" href="b1.html">Ver dados da minha cidade</a></div>
+</main>
+<footer class="proto-foot"><span>Protótipo navegável · dados simulados</span></footer>
+<script src="assets/proto.js"></script>
+</body>
+</html>

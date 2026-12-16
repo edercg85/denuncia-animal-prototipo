@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>W1 · Formulário sem expor o número · Denúncia Animal (protótipo)</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="">
+<div class="protobar" role="navigation" aria-label="Navegação do protótipo">
+  <span class="pb-id">W1</span><span class="pb-title">Formulário sem expor o número</span><span class="pb-fase">Fase 2</span>
+  <span class="pb-sp"></span>
+  <a href="#" data-back>← <span class="pb-label">Voltar</span></a>
+  <a href="mapa.html">☰ <span class="pb-label">Mapa das telas</span></a>
+  <a class="pb-viewer" href="celular.html">📱 Ver no celular</a>
+  
+</div>
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="l1.html"><img src="assets/logo.svg" alt="">denúncia animal</a>
+  <nav class="site-nav" aria-label="Site">
+    <a class="nav-link" href="l1.html#como">Como funciona</a>
+    <a class="nav-link" href="b1.html">Dados da cidade</a>
+    <a class="nav-link" href="#" data-sim="Página para órgãos públicos: fora do escopo do protótipo">Para órgãos públicos</a>
+    
+  </nav>
+</div></header><main class="wrap" style="padding:28px 20px;max-width:760px">
+  <h1>Denunciar sem expor meu número</h1>
+  <p class="muted">As mesmas perguntas do WhatsApp, num formulário. No protótipo, as respostas do caso #0417 já estão preenchidas.</p>
+  <div class="stepper" aria-label="Etapas"><span>1 Emergência?</span><span>2 Onde</span><span>3 Animal</span><span>4 Situação</span><span>5 Há quanto tempo</span><span>6 Evidências</span></div>
+  <div class="card stack">
+    <fieldset class="field"><legend>1. O animal corre risco de morte agora?</legend><div class="chips"><span class="chip">Sim → ligue 190</span><span class="chip on">Não</span></div></fieldset>
+    <div class="field"><label for="end">2. Onde o animal está?</label><input id="end" type="text" value="Rua dos Ipês, 85 – Parque das Nações, Santo André" readonly></div>
+    <fieldset class="field"><legend>3. Qual animal?</legend><div class="chips"><span class="chip on">Cão</span><span class="chip">Gato</span><span class="chip">Ave</span><span class="chip">Cavalo/boi</span><span class="chip">Outro</span></div></fieldset>
+    <fieldset class="field"><legend>4. O que está acontecendo?</legend><div class="chips"><span class="chip">Sem água ou comida</span><span class="chip">Acorrentado/preso</span><span class="chip on">Muitos animais em espaço pequeno</span><span class="chip on">Sujeira ou sem abrigo</span><span class="chip">Agressão</span><span class="chip">Abandonado</span><span class="chip">Ferido ou doente</span></div></fieldset>
+    <fieldset class="field"><legend>5. Há quanto tempo?</legend><div class="chips"><span class="chip">Hoje</span><span class="chip">Alguns dias</span><span class="chip on">Mais de uma semana</span><span class="chip">Não sei</span></div></fieldset>
+    <div class="field"><label for="desc">6. Descreva e anexe fotos ou vídeo</label><textarea id="desc" rows="4" readonly>São 5 cães, de porte pequeno e médio, num quintal pequeno. Tem sujeira acumulada e mau cheiro, e eles ficam no sol sem abrigo. Vejo isso da minha janela há mais de um mês.</textarea>
+      <div class="thumbs" style="margin-top:10px"><div class="thumb"><b>📷</b>foto 1</div><div class="thumb"><b>📷</b>foto 2</div><div class="thumb"><b>🎥</b>vídeo</div></div>
+      <p class="small muted" style="margin-top:8px">🛡️ Fotografe da rua ou da sua janela. Não entre na propriedade.</p></div>
+    <a class="btn btn-cta btn-block" href="w2.html">Ver para onde vai</a>
+  </div>
+</main>
+<footer class="proto-foot"><span>Protótipo navegável · dados simulados</span></footer>
+<script src="assets/proto.js"></script>
+</body>
+</html>

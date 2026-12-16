@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O2 · Painel: fila de triagem · Denúncia Animal (protótipo)</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="">
+<div class="protobar" role="navigation" aria-label="Navegação do protótipo">
+  <span class="pb-id">O2</span><span class="pb-title">Painel: fila de triagem</span><span class="pb-fase">Fase 2</span>
+  <span class="pb-sp"></span>
+  <a href="#" data-back>← <span class="pb-label">Voltar</span></a>
+  <a href="mapa.html">☰ <span class="pb-label">Mapa das telas</span></a>
+  <a class="pb-viewer" href="celular.html">📱 Ver no celular</a>
+  <a class="pb-next" href="o3.html" title="Jornada completa, passo 12/19">Próxima → <span class="pb-label">O3</span></a>
+</div>
+<div class="app">
+  <aside class="app-side" aria-label="Menu do painel">
+    <a class="logo" href="o2.html"><img src="assets/logo.svg" alt="" style="background:#fff;border-radius:8px;padding:2px">Gestão</a>
+    <div class="org">Prefeitura de Santo André<br>Bem-Estar e Proteção Animal<br><span class="tag tag-sim" style="margin-top:6px">simulação</span></div>
+    <a class="nav on" href="o2.html">Fila</a><a class="nav" href="o5.html">Indicadores</a><a class="nav" href="o6.html">Relatórios</a>
+    <a class="nav" href="#" data-sim="Exportação CSV (simulada)">Exportar</a>
+    <div class="user">👤 Cláudia · triagem</div>
+  </aside>
+  <main class="app-main"><div class="app-top"><h1>Fila de triagem</h1><span class="sp"></span><span class="muted small">Atualizado em 02/12/2026, 08:10</span></div>
+<div class="grid-4">
+  <div class="kpi"><div class="k-label">Novas</div><div class="k-valor">8</div><div class="k-delta">desde ontem</div></div>
+  <div class="kpi alerta"><div class="k-label">Urgentes</div><div class="k-valor">2</div><div class="k-delta">⚠ prioridade alta</div></div>
+  <div class="kpi"><div class="k-label">Aguardando vistoria</div><div class="k-valor">11</div></div>
+  <div class="kpi atencao"><div class="k-label">Sem retorno &gt; 30 dias</div><div class="k-valor">4</div><div class="k-delta">prazo da Lei 13.460</div></div>
+</div>
+<div class="filtros" aria-label="Filtros (inativos no protótipo)"><span>Período: últimos 30 dias ▾</span><span>Bairro: todos ▾</span><span>Espécie: todas ▾</span><span>Status: em aberto ▾</span><span>Origem: todas ▾</span></div>
+<table class="resp">
+  <thead><tr><th>Prioridade</th><th>Caso</th><th>Bairro</th><th>Espécie</th><th>Situação</th><th>Completude</th><th>Aberto há</th><th>Origem</th><th>Status</th></tr></thead>
+  <tbody><tr class="click destaque" data-href="o3.html" tabindex="0">
+<td data-label="Prioridade"><span class="prio alta">Alta</span></td>
+<td data-label="Caso"><b>#0417</b></td><td data-label="Bairro">Parque das Nações</td><td data-label="Espécie">Cão (5)</td>
+<td data-label="Situação">Muitos animais, sujeira, sem abrigo</td>
+<td data-label="Completude"><span class="barra"><i><b style="width:100%"></b></i>6/6</span></td>
+<td data-label="Aberto há">1 dia</td><td data-label="Origem" class="small">WhatsApp</td><td data-label="Status"><span class="tag">nova</span></td></tr><tr>
+<td data-label="Prioridade"><span class="prio alta">Alta</span></td>
+<td data-label="Caso"><b>#0412</b></td><td data-label="Bairro">Vila Luzita</td><td data-label="Espécie">Cão</td>
+<td data-label="Situação">Sem água, acorrentado</td>
+<td data-label="Completude"><span class="barra"><i><b style="width:83%"></b></i>5/6</span></td>
+<td data-label="Aberto há">2 dias</td><td data-label="Origem" class="small">Web anônima</td><td data-label="Status"><span class="tag">nova</span></td></tr><tr class="click " data-href="o3b.html" tabindex="0">
+<td data-label="Prioridade"><span class="prio media">Média</span></td>
+<td data-label="Caso"><b>#0398 +2</b></td><td data-label="Bairro">Jardim Santo André</td><td data-label="Espécie">Gato (8)</td>
+<td data-label="Situação">3 denúncias, mesmo endereço</td>
+<td data-label="Completude"><span class="barra"><i><b style="width:100%"></b></i>6/6</span></td>
+<td data-label="Aberto há">4 dias</td><td data-label="Origem" class="small">WhatsApp · Colab</td><td data-label="Status"><span class="tag tag-neutro">duplicadas</span></td></tr><tr>
+<td data-label="Prioridade"><span class="prio alta">Alta</span></td>
+<td data-label="Caso"><b>#0405</b></td><td data-label="Bairro">Utinga</td><td data-label="Espécie">Gato</td>
+<td data-label="Situação">Agressão</td>
+<td data-label="Completude"><span class="barra"><i><b style="width:67%"></b></i>4/6</span></td>
+<td data-label="Aberto há">3 dias</td><td data-label="Origem" class="small">WhatsApp</td><td data-label="Status"><span class="tag tag-alerta">crime → DEPA</span></td></tr><tr>
+<td data-label="Prioridade"><span class="prio media">Média</span></td>
+<td data-label="Caso"><b>#0391</b></td><td data-label="Bairro">Camilópolis</td><td data-label="Espécie">Cão (2)</td>
+<td data-label="Situação">Sem abrigo</td>
+<td data-label="Completude"><span class="barra"><i><b style="width:83%"></b></i>5/6</span></td>
+<td data-label="Aberto há">6 dias</td><td data-label="Origem" class="small">Importada (0800)</td><td data-label="Status"><span class="tag tag-neutro">vistoria agendada</span></td></tr><tr>
+<td data-label="Prioridade"><span class="prio media">Média</span></td>
+<td data-label="Caso"><b>#0386</b></td><td data-label="Bairro">Santa Teresinha</td><td data-label="Espécie">Cão</td>
+<td data-label="Situação">Ferido ou doente</td>
+<td data-label="Completude"><span class="barra"><i><b style="width:100%"></b></i>6/6</span></td>
+<td data-label="Aberto há">8 dias</td><td data-label="Origem" class="small">WhatsApp</td><td data-label="Status"><span class="tag tag-neutro">vistoria agendada</span></td></tr><tr>
+<td data-label="Prioridade"><span class="prio baixa">Baixa</span></td>
+<td data-label="Caso"><b>#0377</b></td><td data-label="Bairro">Vila Assunção</td><td data-label="Espécie">Ave</td>
+<td data-label="Situação">Sujeira</td>
+<td data-label="Completude"><span class="barra"><i><b style="width:50%"></b></i>3/6</span></td>
+<td data-label="Aberto há">12 dias</td><td data-label="Origem" class="small">Importada (Colab)</td><td data-label="Status"><span class="tag tag-neutro">aguardando dados</span></td></tr><tr>
+<td data-label="Prioridade"><span class="prio baixa">Baixa</span></td>
+<td data-label="Caso"><b>#0362</b></td><td data-label="Bairro">Parque Capuava</td><td data-label="Espécie">Cão</td>
+<td data-label="Situação">Abandonado</td>
+<td data-label="Completude"><span class="barra"><i><b style="width:67%"></b></i>4/6</span></td>
+<td data-label="Aberto há">15 dias</td><td data-label="Origem" class="small">Web anônima</td><td data-label="Status"><span class="tag tag-ok">concluída</span></td></tr></tbody>
+</table>
+<p class="small muted" style="margin-top:10px">Clique no <b>#0417</b> (destacado) ou no grupo de duplicadas. Os demais casos são fictícios, só para compor a fila. A coluna “origem” mostra denúncias importadas dos canais que a Prefeitura já usa.</p></main>
+</div>
+<footer class="proto-foot"><span>Protótipo navegável · dados simulados</span></footer>
+<script src="assets/proto.js"></script>
+</body>
+</html>
