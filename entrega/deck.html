@@ -1,0 +1,446 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pitch Deck · Denúncia Animal</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--p:#0E5E5A;--pe:#0A4744;--pc:#D7EDEA;--a:#F2A93B;--e:#C62828;--s:#2E7D4F;--t:#1F2933;--t2:#52606D;--f:#F4F6F6;--b:#DCE2E2}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--t);font-variant-numeric:tabular-nums;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3,p{margin:0}
+.muted{color:var(--t2)}
+b,strong{font-weight:700}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:6px 8px;border-bottom:1px solid var(--b)}
+th{font-weight:600;color:var(--t2);font-size:.85em;text-transform:uppercase;letter-spacing:.03em}
+td.n,th.n{text-align:right}
+.tag{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600;background:var(--pc);color:var(--pe)}
+.tag.a{background:#FCEBCB;color:#7A4D00}
+.tag.e{background:#FDE7E7;color:var(--e)}
+
+@page{size:1280px 720px;margin:0}
+.s{width:1280px;height:720px;position:relative;overflow:hidden;page-break-after:always;padding:52px 64px 48px;background:#fff}
+.s:last-child{page-break-after:auto}
+.k{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--p);margin-bottom:10px}
+.s h2{font-size:38px;line-height:1.12;font-weight:800;letter-spacing:-.01em;margin-bottom:26px;max-width:1080px}
+.s h3{font-size:19px;font-weight:700;margin-bottom:6px}
+.s p,.s li{font-size:17px;line-height:1.45}
+.s ul{margin:0;padding-left:20px}
+.s li+li{margin-top:6px}
+.rod{position:absolute;left:64px;right:64px;bottom:20px;display:flex;justify-content:space-between;font-size:11.5px;color:#7B8794}
+.rod .lg{display:flex;align-items:center;gap:6px;font-weight:600;color:var(--p)}
+.rod .lg svg{width:18px;height:18px}
+.fonte{position:absolute;left:64px;right:64px;bottom:42px;font-size:11px;color:#7B8794;line-height:1.35}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--f);border-radius:14px;padding:20px 22px}
+.card.p{background:var(--p);color:#fff}
+.card.c{background:var(--pc)}
+.big{font-size:54px;font-weight:800;line-height:1;color:var(--p);letter-spacing:-.02em}
+.big.e{color:var(--e)}
+.big small{font-size:24px;font-weight:700}
+.lbl{font-size:15.5px;line-height:1.35;margin-top:8px}
+.quote{font-size:19px;line-height:1.4;font-style:italic;border-left:4px solid var(--a);padding-left:16px;color:var(--t)}
+.quote span{display:block;font-style:normal;font-size:12.5px;color:var(--t2);margin-top:6px}
+.shot{border-radius:12px;border:1px solid var(--b);overflow:hidden;background:#fff;box-shadow:0 4px 18px rgba(31,41,51,.10)}
+.shot img{display:block;width:100%}
+.cap{font-size:13.5px;margin-top:8px;line-height:1.3}
+.cap b{color:var(--p)}
+table.t td,table.t th{font-size:15px;padding:7px 9px}
+.capa{background:var(--p);color:#fff;padding:64px 72px}
+.capa .k{color:var(--a)}
+.capa h1{font-size:60px;line-height:1.05;font-weight:800;letter-spacing:-.02em;max-width:900px}
+.capa .cena{font-size:25px;line-height:1.45;max-width:820px;margin-top:28px;color:#E6F2F0}
+.capa .marca{display:flex;align-items:center;gap:14px;font-size:28px;font-weight:800}
+.capa .marca svg{width:56px;height:56px;background:#fff;border-radius:14px;padding:6px}
+.capa .time{position:absolute;left:72px;right:72px;bottom:40px;font-size:13.5px;color:#BFE0DB;display:flex;justify-content:space-between}
+.cadeia{display:flex;gap:8px;align-items:stretch;margin:6px 0 22px}
+.cadeia div{flex:1;background:var(--f);border-radius:10px;padding:12px 10px;font-size:14px;line-height:1.3;text-align:center;position:relative}
+.cadeia div.on{background:var(--p);color:#fff;font-weight:600}
+.cadeia div b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px;opacity:.75}
+.verbo{font-size:30px;font-weight:800;color:var(--p);margin-bottom:4px}
+.passo{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--t2);text-transform:uppercase}
+.qr{display:flex;gap:18px;align-items:center}
+.qr svg{width:150px;height:150px;flex:none;background:#fff;border-radius:6px}
+.ok{color:var(--s);font-weight:700}
+.pend{color:#B26B00;font-weight:700}
+
+nav.web{position:fixed;top:0;left:0;right:0;z-index:9;height:48px;display:flex;align-items:center;gap:16px;
+ padding:0 18px;background:var(--p);color:#fff;font:600 14px Inter,system-ui,sans-serif}
+nav.web a{color:#fff;text-decoration:none}
+nav.web span{flex:1;opacity:.85;font-weight:500}
+nav.web button{background:rgba(255,255,255,.14);border:0;color:#fff;font:600 14px Inter,sans-serif;padding:6px 11px;border-radius:7px;cursor:pointer}
+nav.web *{white-space:nowrap}
+@media (max-width:600px){nav.web{gap:10px;padding:0 12px}nav.web span{font-size:0}#tela{display:none}}
+@media print{nav.web{display:none}}
+
+@media screen{
+ html,body{height:100%;overflow:hidden;background:#162022}
+ #palco{position:absolute;left:50%;top:calc(50% + 24px);width:1280px;height:720px;transform-origin:center}
+ #palco .s{display:none;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+ #palco .s.on{display:block}
+ #lados{position:fixed;top:48px;left:0;right:0;bottom:0;display:flex}
+ #lados div{flex:1;cursor:pointer}
+}
+@media print{#palco{transform:none!important;position:static!important}#lados{display:none}}
+</style></head><body><nav class="web"><a href="./">← Entrega E4</a><span>Pitch Deck</span><button id="ant">←</button><b id="num"></b><button id="prox">→</button><button id="tela">Tela cheia</button><a href="pdf/01_Pitch_Deck_Denuncia_Animal.pdf">Baixar PDF</a></nav><div id="lados"><div id="esq"></div><div id="dir"></div></div><div id="palco"><section class="s capa">
+<div class="marca"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Denúncia Animal">
+  <!-- balão de conversa; a ponta inferior forma o apoio da pata -->
+  <path d="M10 6h44a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H30l-12 12v-12h-8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#0E5E5A"/>
+  <!-- pata -->
+  <g fill="#F2A93B">
+    <ellipse cx="32" cy="32" rx="8.5" ry="7"/>
+    <ellipse cx="20.5" cy="22" rx="3.6" ry="4.6" transform="rotate(-20 20.5 22)"/>
+    <ellipse cx="28" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="36" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="43.5" cy="22" rx="3.6" ry="4.6" transform="rotate(20 43.5 22)"/>
+  </g>
+</svg>
+ denúncia animal</div>
+<div style="height:70px"></div>
+<div class="k">Uma cena de Santo André (SP)</div>
+<h1>Da janela, Mariana vê cinco cães num quintal sujo, sem abrigo, há mais de um mês.</h1>
+<p class="cena">Ela quer denunciar. Liga para o 190? Para a prefeitura? Para a Polícia Civil? O que precisa fotografar? E, depois de enviar, alguém vai contar o que aconteceu?</p>
+<p class="cena" style="font-weight:700;color:#fff;margin-top:18px">Denuncie certo, uma única vez, e saiba o que aconteceu.</p>
+<div class="time"><span>E.C.G. · L.T.F. · O.A.P.L. · T.N.</span><span>Mentor: T.P.T.</span></div>
+</section>
+<section class="s "><div class="k">Problema · quem denuncia</div><h2>A denúncia falha em três pontos: porta errada, prova fraca e silêncio depois do envio</h2>
+<div class="g3">
+ <div class="card"><div class="passo">1 · Porta errada</div><div class="big" style="margin-top:10px">51,3<small>%</small></div>
+  <p class="lbl">não sabem onde denunciar maus-tratos a cão ou gato. O canal lembrado é o <b>190</b> genérico (39,1%).</p></div>
+ <div class="card"><div class="passo">2 · Prova fraca</div><div class="big" style="margin-top:10px">43,6<small>%</small></div>
+  <p class="lbl">não sabem quais provas reunir para a denúncia ser aproveitada.</p></div>
+ <div class="card"><div class="passo">3 · Silêncio</div><div class="big" style="margin-top:10px">58,8<small>%</small></div>
+  <p class="lbl">de quem já denunciou não teve retorno, e o mesmo percentual precisou de <b>mais de um canal</b>.</p></div>
+</div>
+<div class="g2" style="margin-top:30px">
+ <p class="quote">“A demora para fazê-lo, ficar jogando de um lado para o outro me faria desistir.”<span>Resposta aberta do formulário · 35 a 44 anos, São Paulo</span></p>
+ <p class="quote">“Muita gente desiste só pela dificuldade de encontrar as informações necessárias para denúncia.”<span>Resposta aberta do formulário · 45 a 54 anos, Minas Gerais</span></p>
+</div><div class="fonte">Fonte: pesquisa própria com 78 respondentes (Google Forms, ago/2026). As frases são respostas escritas, não entrevistas.</div><div class="rod"><span class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Denúncia Animal">
+  <!-- balão de conversa; a ponta inferior forma o apoio da pata -->
+  <path d="M10 6h44a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H30l-12 12v-12h-8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#0E5E5A"/>
+  <!-- pata -->
+  <g fill="#F2A93B">
+    <ellipse cx="32" cy="32" rx="8.5" ry="7"/>
+    <ellipse cx="20.5" cy="22" rx="3.6" ry="4.6" transform="rotate(-20 20.5 22)"/>
+    <ellipse cx="28" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="36" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="43.5" cy="22" rx="3.6" ry="4.6" transform="rotate(20 43.5 22)"/>
+  </g>
+</svg>
+ Denúncia Animal · Startup One · FIAP MBA 9ASOR</span><span>Entrega Parcial 4 · dez/2026 · 2/12</span></div></section>
+<section class="s "><div class="k">Contexto · por que agora</div><h2>Os casos se multiplicaram, mas quase nenhuma denúncia vira responsabilização</h2>
+<div class="g4">
+ <div class="card"><div class="big">20×</div><p class="lbl">casos de maus-tratos na Justiça: de <b>245</b> (2020) para <b>4.919</b> (2025), cerca de 13 por dia (CNJ).</p></div>
+ <div class="card"><div class="big">57<small> mil</small></div><p class="lbl">inquéritos por maus-tratos abertos no Brasil em três anos; SP, MG e RJ lideram (Escavador).</p></div>
+ <div class="card"><div class="big e">1<small>%</small></div><p class="lbl">das ~19.750 denúncias da Delegacia Virtual de MS em 2025 chegaram ao Judiciário (pouco mais de 200).</p></div>
+ <div class="card"><div class="big e">~4,2<small> mil</small></div><p class="lbl">das 5.522 decisões sem condenação (2020–2025) foram encerradas por falta de prova técnica (Jusbrasil, 11.197 decisões).</p></div>
+</div>
+<div class="g2" style="margin-top:28px">
+ <div><h3>A lei endureceu</h3><p>A Lei 14.064/2020 (Lei Sansão) elevou a pena por maus-tratos a cães e gatos para <b>2 a 5 anos de reclusão</b>, multa e proibição da guarda. Sem denúncia bem instruída, a lei não se aplica.</p></div>
+ <div><h3>A demanda já chega aos canais</h3><p>A DEPA (Polícia Civil de SP) recebeu <b>20.916</b> denúncias em 2025. No SP156 da capital, as queixas de criação inadequada de animais foram de 1.976 (2024) para <b>10.912</b> (2025).</p></div>
+</div><div class="fonte">Fontes: CNJ via Jovem Pan (2026); Escavador via Bahia Notícias (2026); Suprova-MS via Midiamax (2026); Jusbrasil via Jornal Viamão (2026); Planalto, Lei 14.064/2020; SSP-SP/DEPA e Prefeitura de SP (SP156). Links no documento de validação.</div><div class="rod"><span class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Denúncia Animal">
+  <!-- balão de conversa; a ponta inferior forma o apoio da pata -->
+  <path d="M10 6h44a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H30l-12 12v-12h-8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#0E5E5A"/>
+  <!-- pata -->
+  <g fill="#F2A93B">
+    <ellipse cx="32" cy="32" rx="8.5" ry="7"/>
+    <ellipse cx="20.5" cy="22" rx="3.6" ry="4.6" transform="rotate(-20 20.5 22)"/>
+    <ellipse cx="28" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="36" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="43.5" cy="22" rx="3.6" ry="4.6" transform="rotate(20 43.5 22)"/>
+  </g>
+</svg>
+ Denúncia Animal · Startup One · FIAP MBA 9ASOR</span><span>Entrega Parcial 4 · dez/2026 · 3/12</span></div></section>
+<section class="s "><div class="k">Cadeia de valor</div><h2>O caso morre no começo da cadeia, e é ali que atuamos</h2>
+<div class="cadeia">
+ <div class="on"><b>1 · Cidadão</b>relato vago, sem prova</div>
+ <div class="on"><b>2 · Canal</b>190, 181, 197, DEPA, 156, IBAMA, MP</div>
+ <div class="on"><b>3 · Triagem</b>sem endereço, espécie ou prova</div>
+ <div><b>4 · Vistoria</b>prefeitura, zoonoses</div>
+ <div><b>5 · Perícia</b>laudo veterinário</div>
+ <div><b>6 · Polícia</b>inquérito</div>
+ <div><b>7 · MP</b>denúncia formal</div>
+ <div><b>8 · Destino</b>resgate ou guarda</div>
+</div>
+<div class="g2">
+ <div>
+  <h3>Sete canais, nenhum ponto único</h3>
+  <p>Cada canal cuida de um pedaço: 190 para flagrante, DEPA para crime em SP, 156 para condições sanitárias, IBAMA para silvestres. Não há canal nacional; tramita no Senado uma ideia legislativa para criar um Disque-Denúncia Nacional de Maus-Tratos.</p>
+  <p style="margin-top:14px"><b>Onde a Denúncia Animal entra:</b> etapas 1 a 3. Leva o relato ao órgão certo, com a prova mínima, antes que o resto da cadeia dependa de uma denúncia malfeita.</p>
+ </div>
+ <div class="card c">
+  <h3>Quem sente a dor que alguém paga para resolver</h3>
+  <p>O <b>órgão receptor</b> (departamento de bem-estar animal, zoonoses, vigilância em saúde) recebe relatos fora da competência, duplicados e sem prova. Perde vistorias e não tem dados para a gestão. É o nosso <b>cliente pagante</b>: a prefeitura de porte médio.</p>
+  <p style="margin-top:10px">Ganham também: delegacia e MP (caso mais bem instruído), protetores e ONGs (dados agregados).</p>
+ </div>
+</div><div class="fonte">Fontes: canais oficiais (Band, 2026; Prefeitura de Porto Alegre); Senado Federal, e-Cidadania, ideia legislativa 215139; cadeia montada pelo grupo, a conferir com o lado receptor.</div><div class="rod"><span class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Denúncia Animal">
+  <!-- balão de conversa; a ponta inferior forma o apoio da pata -->
+  <path d="M10 6h44a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H30l-12 12v-12h-8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#0E5E5A"/>
+  <!-- pata -->
+  <g fill="#F2A93B">
+    <ellipse cx="32" cy="32" rx="8.5" ry="7"/>
+    <ellipse cx="20.5" cy="22" rx="3.6" ry="4.6" transform="rotate(-20 20.5 22)"/>
+    <ellipse cx="28" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="36" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="43.5" cy="22" rx="3.6" ry="4.6" transform="rotate(20 43.5 22)"/>
+  </g>
+</svg>
+ Denúncia Animal · Startup One · FIAP MBA 9ASOR</span><span>Entrega Parcial 4 · dez/2026 · 4/12</span></div></section>
+<section class="s "><div class="k">Solução</div><h2>Um fluxo guiado para o cidadão e uma fila limpa para o órgão</h2>
+<div class="g3">
+ <div class="card"><div class="passo">Cidadão · WhatsApp ou web anônima</div><div class="verbo" style="margin-top:8px">Identificar</div>
+  <p>Quatro perguntas (onde, qual animal, o que acontece, desde quando) e o <b>órgão competente daquele município</b>. Risco imediato vai direto para o 190.</p></div>
+ <div class="card"><div class="passo">Cidadão</div><div class="verbo" style="margin-top:8px">Orientar</div>
+  <p><b>Checklist de evidências</b> com instruções de segurança: o que fotografar, sem entrar no local. A denúncia só sai completa.</p></div>
+ <div class="card"><div class="passo">Cidadão</div><div class="verbo" style="margin-top:8px">Acompanhar</div>
+  <p>Código do caso e <b>avisos de andamento</b>: triagem, vistoria agendada e resultado, sem o cidadão precisar perguntar.</p></div>
+</div>
+<div class="g2" style="margin-top:24px">
+ <div class="card p"><h3>Órgão receptor · painel de triagem (SaaS)</h3>
+  <p>Só o que é da competência, completo, deduplicado e priorizado. O status registrado vira mensagem ao cidadão. Indicadores e relatório mensal para a gestão.</p></div>
+ <div class="card c"><h3>Observatório · dados agregados e anonimizados</h3>
+  <p>Séries por município, bairro e tipo de situação, com supressão de bairros com menos de 5 casos. Nunca mostra casos individuais nem dados pessoais (LGPD).</p></div>
+</div><div class="rod"><span class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Denúncia Animal">
+  <!-- balão de conversa; a ponta inferior forma o apoio da pata -->
+  <path d="M10 6h44a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H30l-12 12v-12h-8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#0E5E5A"/>
+  <!-- pata -->
+  <g fill="#F2A93B">
+    <ellipse cx="32" cy="32" rx="8.5" ry="7"/>
+    <ellipse cx="20.5" cy="22" rx="3.6" ry="4.6" transform="rotate(-20 20.5 22)"/>
+    <ellipse cx="28" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="36" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="43.5" cy="22" rx="3.6" ry="4.6" transform="rotate(20 43.5 22)"/>
+  </g>
+</svg>
+ Denúncia Animal · Startup One · FIAP MBA 9ASOR</span><span>Entrega Parcial 4 · dez/2026 · 5/12</span></div></section>
+<section class="s "><div class="k">Demonstração · protótipo navegável</div><h2>O caso #0417 atravessa as duas pontas</h2>
+<div style="display:grid;grid-template-columns:200px 200px 1fr;gap:20px;align-items:start">
+ <div><div class="shot" style="height:330px"><img src="telas/c6.png"></div><div class="cap"><b>Porta certa.</b> O órgão competente em Santo André, e quando o caminho muda (DEPA, 190).</div></div>
+ <div><div class="shot" style="height:330px"><img src="telas/c7.png"></div><div class="cap"><b>Prova que a vistoria usa.</b> Checklist com instruções de segurança.</div></div>
+ <div>
+  <div><div class="shot" style="height:240px"><img src="telas/o3.png"></div><div class="cap"><b>Do outro lado.</b> A coordenadora da triagem recebe o caso completo, com fotos, checklist 6/6 e linha do tempo, e agenda a vistoria.</div></div>
+  <div class="qr" style="margin-top:14px"><svg viewBox="0 0 205 205" class="segno"><path transform="scale(5)" class="qrline" stroke="#0e5e5a" d="M4 4.5h7m2 0h1m3 0h3m1 0h1m1 0h1m2 0h2m2 0h7m-33 1h1m5 0h1m3 0h1m2 0h3m2 0h1m3 0h3m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m3 0h1m1 0h2m3 0h1m4 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m3 0h1m2 0h5m4 0h3m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m3 0h1m3 0h1m3 0h1m1 0h1m2 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h1m1 0h2m3 0h2m1 0h2m2 0h1m3 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-22 1h1m3 0h7m1 0h1m-24 1h1m2 0h1m1 0h2m1 0h3m2 0h2m1 0h1m2 0h1m1 0h5m1 0h1m-28 1h3m1 0h2m5 0h4m1 0h2m2 0h1m1 0h1m1 0h4m3 0h2m-32 1h2m2 0h2m1 0h4m1 0h2m3 0h5m1 0h2m1 0h2m1 0h1m1 0h1m-22 1h3m1 0h2m2 0h1m1 0h3m2 0h1m1 0h2m-30 1h1m2 0h1m1 0h4m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m3 0h2m2 0h1m2 0h1m-30 1h1m1 0h1m3 0h3m2 0h2m1 0h1m1 0h2m3 0h1m1 0h1m1 0h5m-33 1h2m1 0h1m2 0h1m1 0h1m3 0h1m2 0h2m1 0h1m3 0h2m1 0h2m3 0h2m-31 1h2m1 0h1m2 0h3m4 0h1m1 0h2m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m-32 1h1m2 0h4m1 0h3m1 0h4m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m2 0h1m-31 1h4m2 0h2m1 0h5m1 0h2m3 0h5m1 0h1m1 0h1m1 0h1m-30 1h1m1 0h3m2 0h2m1 0h2m3 0h1m7 0h1m4 0h3m-33 1h1m3 0h1m4 0h1m1 0h1m9 0h5m1 0h1m4 0h1m-31 1h2m2 0h2m1 0h1m2 0h1m1 0h2m1 0h1m1 0h3m1 0h3m5 0h2m-32 1h1m2 0h2m4 0h1m3 0h2m4 0h2m3 0h2m2 0h1m1 0h2m-33 1h2m2 0h1m1 0h7m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h2m1 0h2m1 0h1m-32 1h3m3 0h2m3 0h2m1 0h1m3 0h4m1 0h1m1 0h2m4 0h1m-33 1h1m1 0h2m1 0h2m2 0h1m3 0h2m1 0h2m1 0h10m2 0h2m-25 1h2m1 0h1m2 0h1m1 0h2m1 0h2m1 0h3m3 0h2m2 0h1m-33 1h7m6 0h2m2 0h2m1 0h2m2 0h1m1 0h1m1 0h4m-32 1h1m5 0h1m1 0h3m2 0h2m1 0h3m1 0h3m1 0h1m3 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m2 0h3m2 0h5m1 0h6m2 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h2m2 0h4m3 0h1m3 0h1m1 0h3m-31 1h1m1 0h3m1 0h1m5 0h1m2 0h2m1 0h1m1 0h2m1 0h2m3 0h3m1 0h1m-33 1h1m5 0h1m3 0h1m2 0h2m2 0h2m1 0h5m-25 1h7m1 0h1m1 0h2m1 0h1m1 0h2m4 0h1m2 0h2m2 0h2m1 0h1"/></svg>
+   <div><p style="font-size:15px"><b>Navegue:</b><br><span style="color:var(--p);font-weight:600">edercg85.github.io/denuncia-animal-prototipo/</span></p>
+   <p class="muted" style="font-size:13px;margin-top:6px">27 telas mockadas, ligadas por cliques. Funciona no computador e no celular. Dados simulados: Santo André não é cliente.</p></div></div>
+ </div>
+</div><div class="rod"><span class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Denúncia Animal">
+  <!-- balão de conversa; a ponta inferior forma o apoio da pata -->
+  <path d="M10 6h44a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H30l-12 12v-12h-8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#0E5E5A"/>
+  <!-- pata -->
+  <g fill="#F2A93B">
+    <ellipse cx="32" cy="32" rx="8.5" ry="7"/>
+    <ellipse cx="20.5" cy="22" rx="3.6" ry="4.6" transform="rotate(-20 20.5 22)"/>
+    <ellipse cx="28" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="36" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="43.5" cy="22" rx="3.6" ry="4.6" transform="rotate(20 43.5 22)"/>
+  </g>
+</svg>
+ Denúncia Animal · Startup One · FIAP MBA 9ASOR</span><span>Entrega Parcial 4 · dez/2026 · 6/12</span></div></section>
+<section class="s "><div class="k">Modelo de negócio</div><h2>Quem denuncia nunca paga. Quem recebe a denúncia paga pela fila pronta</h2>
+<div class="g3">
+ <div class="card"><div class="passo">Fase 0–1 · grátis</div><h3 style="margin-top:8px">E-mail semanal ao órgão</h3>
+  <p>Funciona em qualquer cidade desde o 1º dia: orientamos o cidadão para o canal oficial e mandamos ao órgão um resumo semanal dos casos. É a prova de valor que abre a venda.</p></div>
+ <div class="card p"><div class="passo" style="color:#BFE0DB">Linha 1 · licença Gestão</div><h3 style="margin-top:8px">SaaS municipal</h3>
+  <div class="big" style="color:#fff;font-size:44px;margin-top:6px">R$ 2.500<small>/mês</small></div>
+  <p style="margin-top:8px">Por município (R$ 2.700 em 2029, R$ 2.900 em 2030), contratado por dispensa de valor (Lei 14.133, art. 75, II) como serviço contínuo. Pacote de consórcio com 30% de desconto.</p></div>
+ <div class="card c"><div class="passo">Linha 2 · licenças Observatório</div><h3 style="margin-top:8px">Dados agregados</h3>
+  <table class="t" style="margin-top:4px"><tr><td>Municipal</td><td class="n">R$ 29/mês</td></tr><tr><td>Estadual</td><td class="n">R$ 149/mês</td></tr>
+  <tr><td>Nacional</td><td class="n">R$ 490/mês</td></tr><tr><td>Institucional</td><td class="n">a partir de R$ 1.200</td></tr></table></div>
+</div>
+<p style="margin-top:22px"><b>Regras:</b> o cidadão nunca paga; dados pessoais nunca são vendidos; caso individual só para o órgão competente. ONGs de campo são parceiras de verificação e não pagam. Patrocínio pet e editais só entram no cenário otimista.</p>
+<div class="fonte">Fonte: business case da E3 (revisão pós-feedback, dez/2026).</div><div class="rod"><span class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Denúncia Animal">
+  <!-- balão de conversa; a ponta inferior forma o apoio da pata -->
+  <path d="M10 6h44a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H30l-12 12v-12h-8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#0E5E5A"/>
+  <!-- pata -->
+  <g fill="#F2A93B">
+    <ellipse cx="32" cy="32" rx="8.5" ry="7"/>
+    <ellipse cx="20.5" cy="22" rx="3.6" ry="4.6" transform="rotate(-20 20.5 22)"/>
+    <ellipse cx="28" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="36" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="43.5" cy="22" rx="3.6" ry="4.6" transform="rotate(20 43.5 22)"/>
+  </g>
+</svg>
+ Denúncia Animal · Startup One · FIAP MBA 9ASOR</span><span>Entrega Parcial 4 · dez/2026 · 7/12</span></div></section>
+<section class="s "><div class="k">Mercado</div><h2>Começamos pelas prefeituras paulistas de porte médio</h2>
+<div style="display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center">
+ <div style="position:relative;height:420px">
+  <div style="position:absolute;left:0;top:0;width:420px;height:420px;border-radius:50%;background:var(--pc)"></div>
+  <div style="position:absolute;left:95px;top:150px;width:270px;height:270px;border-radius:50%;background:#6BAFA8"></div>
+  <div style="position:absolute;left:180px;top:300px;width:120px;height:120px;border-radius:50%;background:var(--p)"></div>
+  <div style="position:absolute;left:90px;top:40px;width:240px;text-align:center"><b style="font-size:26px">R$ 167 mi/ano</b><br><span style="font-size:14px">TAM · 5.570 municípios × R$ 30 mil</span></div>
+  <div style="position:absolute;left:140px;top:190px;width:180px;text-align:center;color:#fff"><b style="font-size:24px">R$ 19,4 mi/ano</b><br><span style="font-size:13.5px">SAM · 645 municípios de SP</span></div>
+  <div style="position:absolute;left:180px;top:335px;width:120px;text-align:center;color:#fff"><b style="font-size:20px">36</b><br><span style="font-size:12px">municípios em 2030</span></div>
+ </div>
+ <div>
+  <h3>Meta do Ano 3 (2030, cenário base)</h3>
+  <p><b>36 municípios ativos</b> (5,6% dos municípios de SP) e <b>R$ 1,1 milhão</b> de receita.</p>
+  <h3 style="margin-top:20px">Por que prefeitura de porte médio</h3>
+  <p>Tem departamento de bem-estar animal, compra por dispensa de valor e não tem fluxo próprio. A capital já tem o SP156 com IA e compraria por licitação.</p>
+  <h3 style="margin-top:20px">Como escalar</h3>
+  <p>Em 2030, consórcios intermunicipais (pacotes de 5 municípios pequenos). ONGs e protetores trazem cidadãos e assinantes do Observatório.</p>
+ </div>
+</div><div class="fonte">Fonte: business case da E3; IBGE (5.570 municípios; 645 em SP).</div><div class="rod"><span class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Denúncia Animal">
+  <!-- balão de conversa; a ponta inferior forma o apoio da pata -->
+  <path d="M10 6h44a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H30l-12 12v-12h-8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#0E5E5A"/>
+  <!-- pata -->
+  <g fill="#F2A93B">
+    <ellipse cx="32" cy="32" rx="8.5" ry="7"/>
+    <ellipse cx="20.5" cy="22" rx="3.6" ry="4.6" transform="rotate(-20 20.5 22)"/>
+    <ellipse cx="28" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="36" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="43.5" cy="22" rx="3.6" ry="4.6" transform="rotate(20 43.5 22)"/>
+  </g>
+</svg>
+ Denúncia Animal · Startup One · FIAP MBA 9ASOR</span><span>Entrega Parcial 4 · dez/2026 · 8/12</span></div></section>
+<section class="s "><div class="k">Diferenciais e alternativas</div><h2>Cada alternativa cobre um pedaço da jornada. Nenhuma fecha o ciclo</h2>
+<table class="t">
+<tr><th>Alternativa</th><th>O que faz</th><th>O que não faz</th></tr>
+<tr><td><b>190 e Disque 181</b></td><td>Recebem relatos por telefone; 190 para emergência</td><td>Não orientam sobre prova nem devolvem o resultado</td></tr>
+<tr><td><b>DEPA-SP</b> (Polícia Civil)</td><td>Recebe a denúncia online, com fotos; 20.916 em 2025</td><td>Exige CPF; não orienta sobre o que é da prefeitura</td></tr>
+<tr><td><b>SP156, Colab, 156 municipais</b></td><td>Zeladoria para tudo; o SP156 já tem WhatsApp e IA</td><td>Sem checklist de prova, sem separar crime de caso administrativo, sem fila de bem-estar animal</td></tr>
+<tr><td><b>ONGs com gerador de documento</b></td><td>Ajudam a montar o texto da denúncia</td><td>Não roteiam, não entregam ao órgão, não acompanham; ficam com os dados</td></tr>
+</table>
+<div class="card c" style="margin-top:22px"><p><b>Nossa diferença:</b> somos os únicos a (1) rotear por município e situação, (2) qualificar o relato com o que a triagem precisa, (3) devolver o status ao cidadão e (4) transformar o fluxo em dado agregado para a gestão. A base de roteamento curada por município é o ativo difícil de copiar.</p></div>
+<div class="fonte">Fonte: E2, seção 8; pesquisa de canais em 15/12/2026. Pendente: benchmark nominal de 3 a 5 ONGs com gerador de documento.</div><div class="rod"><span class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Denúncia Animal">
+  <!-- balão de conversa; a ponta inferior forma o apoio da pata -->
+  <path d="M10 6h44a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H30l-12 12v-12h-8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#0E5E5A"/>
+  <!-- pata -->
+  <g fill="#F2A93B">
+    <ellipse cx="32" cy="32" rx="8.5" ry="7"/>
+    <ellipse cx="20.5" cy="22" rx="3.6" ry="4.6" transform="rotate(-20 20.5 22)"/>
+    <ellipse cx="28" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="36" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="43.5" cy="22" rx="3.6" ry="4.6" transform="rotate(20 43.5 22)"/>
+  </g>
+</svg>
+ Denúncia Animal · Startup One · FIAP MBA 9ASOR</span><span>Entrega Parcial 4 · dez/2026 · 9/12</span></div></section>
+<section class="s "><div class="k">Viabilidade · cenário base</div><h2>Um ano inteiro sem vendas, por causa da eleição, e EBITDA positivo em maio de 2030</h2>
+<div style="display:grid;grid-template-columns:1.15fr 1fr;gap:30px">
+ <div>
+  <svg viewBox="0 0 560 250" width="100%" role="img" aria-label="Curva J, cenário base">
+<line x1="58" x2="548" y1="206.3" y2="206.3" stroke="#E4E9E9"/>
+<text x="52" y="210.3" text-anchor="end" font-size="10" fill="#52606D">-400 mil</text>
+<line x1="58" x2="548" y1="178.8" y2="178.8" stroke="#E4E9E9"/>
+<text x="52" y="182.8" text-anchor="end" font-size="10" fill="#52606D">-300 mil</text>
+<line x1="58" x2="548" y1="151.3" y2="151.3" stroke="#E4E9E9"/>
+<text x="52" y="155.3" text-anchor="end" font-size="10" fill="#52606D">-200 mil</text>
+<line x1="58" x2="548" y1="123.9" y2="123.9" stroke="#E4E9E9"/>
+<text x="52" y="127.9" text-anchor="end" font-size="10" fill="#52606D">-100 mil</text>
+<line x1="58" x2="548" y1="96.4" y2="96.4" stroke="#9AA5B1"/>
+<text x="52" y="100.4" text-anchor="end" font-size="10" fill="#52606D">0</text>
+<line x1="58" x2="548" y1="68.9" y2="68.9" stroke="#E4E9E9"/>
+<text x="52" y="72.9" text-anchor="end" font-size="10" fill="#52606D">+100 mil</text>
+<line x1="58" x2="548" y1="41.5" y2="41.5" stroke="#E4E9E9"/>
+<text x="52" y="45.5" text-anchor="end" font-size="10" fill="#52606D">+200 mil</text>
+<line x1="58" x2="548" y1="14.0" y2="14.0" stroke="#E4E9E9"/>
+<text x="52" y="18.0" text-anchor="end" font-size="10" fill="#52606D">+300 mil</text>
+<line x1="58.0" x2="58.0" y1="14" y2="220" stroke="#E4E9E9"/>
+<text x="62.0" y="238" font-size="11" fill="#52606D">2028</text>
+<line x1="226.0" x2="226.0" y1="14" y2="220" stroke="#E4E9E9"/>
+<text x="230.0" y="238" font-size="11" fill="#52606D">2029</text>
+<line x1="394.0" x2="394.0" y1="14" y2="220" stroke="#E4E9E9"/>
+<text x="398.0" y="238" font-size="11" fill="#52606D">2030</text>
+<rect x="58.0" y="14" width="154.0" height="206" fill="#F2A93B" opacity=".10"/>
+<text x="64.0" y="28" font-size="10" fill="#8A5A00">ano eleitoral: nenhuma venda</text>
+<polyline points="58.0,29.4 72.0,36.0 86.0,42.6 100.0,49.2 114.0,55.8 128.0,62.4 142.0,65.5 156.0,68.6 170.0,71.7 184.0,74.8 198.0,77.9 212.0,39.8 226.0,47.9 240.0,54.2 254.0,59.8 268.0,64.8 282.0,69.1 296.0,72.8 310.0,75.8 324.0,78.3 338.0,80.1 352.0,81.3 366.0,81.8 380.0,81.8 394.0,86.1 408.0,88.4 422.0,89.7 436.0,90.1 450.0,89.5 464.0,88.0 478.0,83.6 492.0,78.3 506.0,72.1 520.0,65.0 534.0,57.0 548.0,48.3" fill="none" stroke="#34867F" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="58.0,103.0 72.0,109.6 86.0,116.2 100.0,122.8 114.0,129.4 128.0,136.0 142.0,139.1 156.0,142.2 170.0,145.3 184.0,148.4 198.0,151.5 212.0,154.6 226.0,162.7 240.0,169.0 254.0,174.6 268.0,179.6 282.0,183.9 296.0,187.6 310.0,190.7 324.0,193.1 338.0,194.9 352.0,196.1 366.0,196.6 380.0,196.6 394.0,200.9 408.0,203.2 422.0,204.5 436.0,204.9 450.0,204.3 464.0,202.9 478.0,198.4 492.0,193.1 506.0,186.9 520.0,179.8 534.0,171.9 548.0,163.1" fill="none" stroke="#0E5E5A" stroke-width="3" />
+<circle cx="436.0" cy="204.9" r="5" fill="#C62828"/>
+<text x="428.0" y="222.9" text-anchor="end" font-size="11" font-weight="700" fill="#C62828">fundo do vale: −R$ 395 mil (abr/2030)</text>
+<text x="428.0" y="112.4" text-anchor="end" font-size="10.5" fill="#34867F">menor saldo com capital: +R$ 23 mil</text>
+</svg>
+  <p class="muted" style="font-size:13px;margin-top:4px">— caixa acumulado sem capital (curva J) · - - saldo com capital dos sócios + anjo</p>
+ </div>
+ <div>
+  <table class="t">
+   <tr><th></th><th class="n">2028</th><th class="n">2029</th><th class="n">2030</th></tr>
+   <tr><td>Receita</td><td class="n">R$ 35 mil</td><td class="n">R$ 325 mil</td><td class="n">R$ 1,10 mi</td></tr>
+   <tr><td>EBITDA</td><td class="n">−R$ 163 mil</td><td class="n">−R$ 149 mil</td><td class="n">+R$ 126 mil</td></tr>
+   <tr><td>Municípios</td><td class="n">0</td><td class="n">13</td><td class="n">36</td></tr>
+   <tr><td>LTV/CAC</td><td class="n">—</td><td class="n">42×</td><td class="n">60×</td></tr>
+  </table>
+  <p style="margin-top:14px;font-size:15.5px"><b>Por que 2028 não vende:</b> a LRF (art. 42) veda despesa nova no fim do mandato. A 1ª venda sai em fev/2029, com as novas gestões.</p>
+  <p style="margin-top:8px;font-size:15.5px"><b>Financiamento:</b> R$ 268 mil dos 4 sócios + anjo de R$ 150 mil em dez/2028. O menor saldo fica em +R$ 23 mil.</p>
+ </div>
+</div><div class="fonte">Fonte: planilha oficial FIAP v2 (aba 📉 Curva J) e business case da E3. Pessimista: 18 municípios e não fecha nem com o anjo; otimista: 58 municípios e EBITDA positivo em jun/2029.</div><div class="rod"><span class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Denúncia Animal">
+  <!-- balão de conversa; a ponta inferior forma o apoio da pata -->
+  <path d="M10 6h44a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H30l-12 12v-12h-8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#0E5E5A"/>
+  <!-- pata -->
+  <g fill="#F2A93B">
+    <ellipse cx="32" cy="32" rx="8.5" ry="7"/>
+    <ellipse cx="20.5" cy="22" rx="3.6" ry="4.6" transform="rotate(-20 20.5 22)"/>
+    <ellipse cx="28" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="36" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="43.5" cy="22" rx="3.6" ry="4.6" transform="rotate(20 43.5 22)"/>
+  </g>
+</svg>
+ Denúncia Animal · Startup One · FIAP MBA 9ASOR</span><span>Entrega Parcial 4 · dez/2026 · 10/12</span></div></section>
+<section class="s "><div class="k">Validação e aprendizados</div><h2>O que já sabemos, o que mudou e o que ainda falta testar</h2>
+<div class="g2">
+ <div>
+  <h3>O que mudou com as evidências</h3>
+  <table class="t">
+   <tr><th>Vimos</th><th>Mudamos</th></tr>
+   <tr><td>A dor não era a “fragmentação de sites”</td><td>Foco em porta errada, prova fraca e silêncio</td></tr>
+   <tr><td>Os 88,5% que aprovam a ideia são viés</td><td>Saiu como prova de demanda; entraram dados oficiais</td></tr>
+   <tr><td>Quem paga é quem recebe a denúncia</td><td>Painel B2G como receita principal</td></tr>
+   <tr><td>Eleição de 2028 trava a compra (feedback E3)</td><td>Nenhuma venda em 2028; 1ª venda em fev/2029</td></tr>
+   <tr><td>SP156 já tem WhatsApp e IA</td><td>Recorte em prefeituras médias; capital vira exemplo</td></tr>
+   <tr><td>Anonimato é barreira</td><td>Web sem expor o número (W1–W3)</td></tr>
+  </table>
+ </div>
+ <div>
+  <h3>Evidências e próximos testes</h3>
+  <p><span class="ok">✓</span> Pesquisa com 78 pessoas (ago/2026)</p>
+  <p><span class="ok">✓</span> Dados oficiais de volume e gargalo (CNJ, Jusbrasil, MS, DEPA)</p>
+  <p><span class="ok">✓</span> Órgão e canais do caso #0417 conferidos em fontes da Prefeitura de Santo André</p>
+  <p style="margin-top:12px"><span class="pend">◷</span> <b>T1 · usabilidade:</b> 5 a 8 pessoas fora da causa animal (meta: ≥ 75% concluem em menos de 5 min)</p>
+  <p><span class="pend">◷</span> <b>T2 · roteamento:</b> 10 cenários conferidos na fonte oficial (meta ≥ 90%)</p>
+  <p><span class="pend">◷</span> <b>T3 · lado receptor:</b> Departamento de Bem-Estar Animal de Santo André</p>
+  <p><span class="pend">◷</span> <b>5 entrevistas</b> com histórias reais, incluindo quem desistiu no meio</p>
+ </div>
+</div><div class="fonte">◷ = ainda não realizado, previsto antes do TCC (26/02/2027). Não usamos respostas de IA como validação de usuário.</div><div class="rod"><span class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Denúncia Animal">
+  <!-- balão de conversa; a ponta inferior forma o apoio da pata -->
+  <path d="M10 6h44a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H30l-12 12v-12h-8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#0E5E5A"/>
+  <!-- pata -->
+  <g fill="#F2A93B">
+    <ellipse cx="32" cy="32" rx="8.5" ry="7"/>
+    <ellipse cx="20.5" cy="22" rx="3.6" ry="4.6" transform="rotate(-20 20.5 22)"/>
+    <ellipse cx="28" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="36" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="43.5" cy="22" rx="3.6" ry="4.6" transform="rotate(20 43.5 22)"/>
+  </g>
+</svg>
+ Denúncia Animal · Startup One · FIAP MBA 9ASOR</span><span>Entrega Parcial 4 · dez/2026 · 11/12</span></div></section>
+<section class="s "><div class="k">Time e próximos passos</div><h2>Quatro sócios técnicos que constroem com IA, organizados por frentes de trabalho</h2>
+<div class="g4"><div class="card"><h3 style="font-size:16.5px">E.C.G.</h3><p style="font-size:14.5px">Arquitetura e integrações</p></div><div class="card"><h3 style="font-size:16.5px">L.T.F.</h3><p style="font-size:14.5px">Experiência do cidadão e painel</p></div><div class="card"><h3 style="font-size:16.5px">O.A.P.L.</h3><p style="font-size:14.5px">Triagem, roteamento e campo</p></div><div class="card"><h3 style="font-size:16.5px">T.N.</h3><p style="font-size:14.5px">Ritmo de entrega e governança de IA</p></div></div>
+<p class="muted" style="margin-top:10px;font-size:14.5px">Sem cargos: venda B2G, parcerias e finanças em rodízio. Estagiário(a) de Direito no mês 7 para o acompanhamento das denúncias; contratações por marco.</p>
+<div class="g3" style="margin-top:24px">
+ <div class="card c"><div class="passo">Até o TCC (fev/2027)</div><p style="margin-top:6px">Testes T1–T3, 5 entrevistas e conversa com o Departamento de Santo André. Benchmark das ONGs com gerador de documento.</p></div>
+ <div class="card c"><div class="passo">2028 · ano eleitoral</div><p style="margin-top:6px">MVP no ar, orientação em qualquer cidade, pilotos gratuitos e e-mail semanal aos órgãos. Anjo de R$ 150 mil em dezembro.</p></div>
+ <div class="card p"><div class="passo" style="color:#BFE0DB">2029–2030</div><p style="margin-top:6px">1º contrato de Gestão em fev/2029, com uma prefeitura de porte médio. Consórcios em 2030. Integração com 156 e Colab é hipótese do Ano 3+.</p></div>
+</div><div class="rod"><span class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Denúncia Animal">
+  <!-- balão de conversa; a ponta inferior forma o apoio da pata -->
+  <path d="M10 6h44a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H30l-12 12v-12h-8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#0E5E5A"/>
+  <!-- pata -->
+  <g fill="#F2A93B">
+    <ellipse cx="32" cy="32" rx="8.5" ry="7"/>
+    <ellipse cx="20.5" cy="22" rx="3.6" ry="4.6" transform="rotate(-20 20.5 22)"/>
+    <ellipse cx="28" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="36" cy="16.5" rx="3.6" ry="4.8"/>
+    <ellipse cx="43.5" cy="22" rx="3.6" ry="4.6" transform="rotate(20 43.5 22)"/>
+  </g>
+</svg>
+ Denúncia Animal · Startup One · FIAP MBA 9ASOR</span><span>Entrega Parcial 4 · dez/2026 · 12/12</span></div></section></div><script>
+const S=[...document.querySelectorAll('#palco .s')],P=document.getElementById('palco'),N=document.getElementById('num');
+let i=Math.max(0,Math.min(S.length-1,(parseInt(location.hash.slice(1))||1)-1));
+function ir(k){i=Math.max(0,Math.min(S.length-1,k));S.forEach((s,j)=>s.classList.toggle('on',j===i));
+ N.textContent=(i+1)+' / '+S.length;history.replaceState(null,'','#'+(i+1))}
+function escala(){const k=Math.min(innerWidth/1280,(innerHeight-48)/720)*.96;P.style.transform=`translate(-50%,-50%) scale(${k})`}
+addEventListener('resize',escala);
+addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();ir(i+1)}
+ if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();ir(i-1)}});
+document.getElementById('ant').onclick=()=>ir(i-1);document.getElementById('prox').onclick=()=>ir(i+1);
+document.getElementById('esq').onclick=()=>ir(i-1);document.getElementById('dir').onclick=()=>ir(i+1);
+document.getElementById('tela').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+escala();ir(i);
+</script></body></html>
